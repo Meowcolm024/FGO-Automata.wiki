@@ -71,7 +71,7 @@ Shift: (0, 0)
 
 #### Shifts （界面位移）
 
-Set the shifts for script (as it is initialized with (0,0))
+Set the shifts for script (as it is initialized with (0,0))  
 设定战斗界面的位移（假如您的屏幕不是1920x1080的话），默认值为(0,0)
 
 ``` python
