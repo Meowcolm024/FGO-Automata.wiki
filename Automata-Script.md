@@ -1,23 +1,24 @@
-## Usage
+## Usage （使用）
 
-1. Use REPL: `python REPL.py`
+1. Use REPL（启动REPL）: `python REPL.py`
 
-2. Execute Script: `python [filename]`
+2. Execute Script（执行脚本）: `python [filename]`
 
-## REPL interface
+## REPL interface （REPL界面）
 
-After executing,you shall see it in Terminal like this:
+After executing, you shall see it in Terminal like this:  
+启动后，您将看到如下界面：
 
 ``` bash
 FGO-Automata REPL
 *> 
 ```
 
-## Commands
+## Commands （指令）
 
-### Helpers 
+### Helpers （辅助函数）
 
-#### Get help: 
+#### Get help （帮助）: 
 
 ``` bash
 # simply type `help`
@@ -56,7 +57,7 @@ Output:
 
 </details>
 
-#### Show info:
+#### Show info （目前设定）:
 
 ``` python
 # show info of current settings
@@ -66,11 +67,12 @@ Support:
 Shift: (0, 0)
 ```
 
-### Settings
+### Settings （设定）
 
-#### Shifts
+#### Shifts （界面位移）
 
 Set the shifts for script (as it is initialized with (0,0))
+设定战斗界面的位移（假如您的屏幕不是1920x1080的话），默认值为(0,0)
 
 ``` python
 # the command
@@ -87,9 +89,10 @@ Usage:
 Reset shifts to ['248', '0']
 ```
 
-#### Checkpoint
+#### Checkpoint （关卡模板图片）
 
 Set the checkpoint of the script (as it is initialized with ""(without a checkpoint))
+设定关卡模板图片的路径
 
 ``` python
 # the command
@@ -106,23 +109,25 @@ Usage:
 Reset checkpoint to assets/Qp4.png
 ```
 
-#### Support
+#### Support （助战模板图片）
 
-Setting support is the same:
+Setting support is the same:  
+设定方法和关卡一样：）
 
 ``` bash
 *> spt="assets/eg-sp1.png"
 Reset support to assets/eg-sp1.png
 ```
 
-### Battle Actions
+### Battle Actions （战斗指令）
 
-#### Servant skills
+#### Servant skills （从者技能）
 
-There are 2 types of commands:
+There are 2 types of commands:  
+有两种servant技能可选（无目标和有目标的技能）：
 
 ``` python
-s[1-9] 			# equals to select_servant_skill(<id of the skill>)
+s[1-9] 		# equals to select_servant_skill(<id of the skill>)
 s[1-9]t[1-3] 	# equals to select_servant_skill(<id of the skill>, <id of the target servant>)
 ```
 
@@ -133,9 +138,10 @@ Examples:
 *> s5t1		# skill 5 with target 1
 ```
 
-#### Master skills
+#### Master skills （御主技能）
 
-There are 3 types of commands:
+There are 3 types of commands:  
+有三种类型可选（无目标从者，有目标和换人技能）
 
 ``` python
 m[1-3]				# select_master_skill(<id of the skill>)
@@ -151,9 +157,10 @@ Examples:
 *> m3o1t3	# Order Change servant 1 (on the left) for servant 3 (on the right)
 ```
 
-#### Select Cards
+#### Select Cards （选择指令卡）
 
-Select at least **ONE** order card
+Select at least **ONE** order card  
+您需要选择**至少一张**指令卡
 
 ``` python
 c[1-8]+		# select_cards(<list of the desired cards(in order)>)
