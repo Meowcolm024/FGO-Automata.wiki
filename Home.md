@@ -4,8 +4,8 @@ A place for related material :)
 
 - Video showcase:
 
-    - Running showcase on [Bilibili](https://www.bilibili.com/video/av73331302)
-    - Script configure *(by Tsuasahi)*: coming soon :)
+    - 展示视频 Running showcase on [Bilibili](https://www.bilibili.com/video/av73331302)
+    - 脚本配置 Script configure *(by Tsuasahi)* on [Bilibili](https://www.bilibili.com/video/av90666157)
 
 - Related projects:
 
