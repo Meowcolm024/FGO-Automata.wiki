@@ -11,3 +11,7 @@ A place for related material :)
 
     - [FGO-One](https://github.com/Meowcolm024/FGO-One) (Fully automatic FGO script) **NOTE: No longer maintains**
     - [FGO_Battle](https://github.com/Meowcolm024/FGO_Battle) (My first FGO script) **NOTE: No longer maintains**
+
+- Forks:
+
+    - [YSFC](https://github.com/YSFC/FGO-Automata)'s modification
